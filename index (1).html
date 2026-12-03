@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#14243b">
+<meta property="og:title" content="삼성스토어 신세계센텀시티 | 구매 고객 안내 FAQ">
+<meta property="og:description" content="구매부터 배송·설치·사후관리까지 궁금한 내용을 편하게 확인해보세요.">
+<meta property="og:type" content="website">
+<title>삼성스토어 고객 안내 | 자주 묻는 질문</title>
+<link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{--navy:#14243b;--blue:#1769e8;--bg:#f3f6fa;--line:#e4eaf1;--text:#18243b;--sub:#68778b}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Pretendard,-apple-system,BlinkMacSystemFont,"Noto Sans KR",Arial,sans-serif}
+.page{width:min(100%,600px);min-height:100vh;margin:auto;background:#fff;padding-bottom:44px;box-shadow:0 0 24px rgba(20,36,59,.04)}
+.hero{padding:28px 22px 24px;background:linear-gradient(145deg,#14243b,#284b75);color:#fff}
+.hero-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.brand{font-size:11px;letter-spacing:.08em;font-weight:800;opacity:.88}
+.share-btn{border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.12);color:#fff;border-radius:999px;padding:6px 12px;font-size:11px;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;gap:4px;transition:background .15s}
+.share-btn:hover{background:rgba(255,255,255,.22)}
+h1{font-size:25px;line-height:1.35;margin:16px 0 8px;letter-spacing:-.02em}
+.hero p{margin:0;color:#d8e4f2;font-size:13px;line-height:1.7}
+main{padding:20px 16px}
+.intro{padding:16px;border:1px solid var(--line);border-radius:17px;background:#f8fbff;margin-bottom:16px}
+.intro b{font-size:14px;display:block}
+.intro p{font-size:12px;line-height:1.65;color:var(--sub);margin:5px 0 0}
+.search-wrap{position:relative;margin-bottom:12px}
+.search{width:100%;padding:14px 40px 14px 15px;border:1px solid var(--line);border-radius:13px;font-size:14px;outline:none;font-family:inherit;background:#fff;transition:border-color .15s}
+.search:focus{border-color:var(--blue);box-shadow:0 0 0 3px rgba(23,105,232,.1)}
+.clear-btn{position:absolute;right:12px;top:50%;transform:translateY(-50%);border:0;background:#e4eaf1;color:#536276;width:22px;height:22px;border-radius:50%;font-size:12px;cursor:pointer;display:none;align-items:center;justify-content:center}
+.clear-btn.visible{display:flex}
+.filters{display:flex;gap:7px;overflow-x:auto;padding:0 0 12px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.filters::-webkit-scrollbar{display:none}
+.filters button{white-space:nowrap;border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 12px;font-size:11px;font-weight:750;color:#536276;cursor:pointer;font-family:inherit;transition:all .15s}
+.filters button.active{background:#eaf2ff;color:var(--blue);border-color:#b9d2fa}
+.toolbar{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px;padding:0 2px}
+.count{font-size:11px;color:var(--sub);font-weight:600}
+.toggle-all{border:0;background:transparent;color:var(--blue);font-size:11px;font-weight:750;cursor:pointer;padding:4px 6px;font-family:inherit}
+.faq{border:1px solid var(--line);border-radius:15px;margin:9px 0;overflow:hidden;background:#fff;transition:border-color .15s}
+.faq.open{border-color:#c6dafc}
+.question{width:100%;border:0;background:#fff;text-align:left;padding:17px 16px;display:flex;gap:12px;align-items:center;justify-content:space-between;color:var(--text);font-size:14px;font-weight:800;line-height:1.55;cursor:pointer;font-family:inherit}
+.question .num{color:var(--blue);font-size:11px;min-width:22px}
+.question .qtext{flex:1}
+.arrow{color:#8290a2;transition:transform .2s;font-size:16px}
+.faq.open .arrow{transform:rotate(180deg);color:var(--blue)}
+.answer{display:none;padding:0 16px 18px;color:#536276;font-size:12.5px;line-height:1.85;border-top:1px solid #f2f5f9;padding-top:14px}
+.faq.open .answer{display:block}
+.answer strong{color:var(--text)}
+.subhead{font-weight:850;color:var(--text);margin:14px 0 5px;font-size:12.5px}
+.subhead:first-child{margin-top:0}
+.tel-box{display:inline-flex;align-items:center;gap:6px;background:#f3f6fa;border:1px solid var(--line);border-radius:8px;padding:4px 9px;margin:2px 0;font-weight:800;color:var(--text)}
+.copy-tel{border:0;background:#1769e8;color:#fff;border-radius:6px;padding:2px 7px;font-size:10px;font-weight:700;cursor:pointer}
+.link{display:block;text-align:center;text-decoration:none;margin-top:10px;padding:13px;border-radius:12px;background:#edf5ff;color:#145dc9;font-size:12px;font-weight:800;transition:background .15s}
+.link:hover{background:#dfecff}
+.link.secondary{background:#f3f5f8;color:#34445a}
+.notice{background:#fff8e8;border:1px solid #f2dfb4;color:#76591c;border-radius:12px;padding:12px;margin-top:12px;font-size:11.5px;line-height:1.7}
+.cost-list{display:grid;gap:8px;margin-top:10px}
+.cost{border:1px solid var(--line);border-radius:12px;padding:11px 12px;background:#fafcff}
+.cost b{display:block;color:var(--text);font-size:12px;margin-bottom:3px}
+.cost span{display:block;font-size:11.5px;color:var(--sub);line-height:1.65}
+mark{background:#fff0a6;color:var(--text);padding:0 2px;border-radius:3px}
+.footer{text-align:center;padding:20px 15px 10px;color:#8995a5;font-size:10.5px;line-height:1.8}
+.top-btn{position:fixed;right:18px;bottom:20px;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--navy);box-shadow:0 4px 12px rgba(20,36,59,.12);font-size:13px;font-weight:800;cursor:pointer;display:none;align-items:center;justify-content:center;z-index:50}
+.top-btn.show{display:flex}
+.toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%) translateY(20px);background:rgba(20,36,59,.94);color:#fff;padding:10px 16px;border-radius:999px;font-size:12px;font-weight:600;opacity:0;pointer-events:none;transition:all .2s;z-index:100;white-space:nowrap}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+.hidden{display:none!important}
+@media(min-width:600px){main{padding:24px}.hero{padding:34px 26px}}
+</style>
+</head>
+<body>
+<div class="page">
+<header class="hero">
+  <div class="hero-top">
+    <div class="brand">SAMSUNG STORE · SHINSEGAE CENTUM CITY</div>
+    <button type="button" class="share-btn" id="shareBtn">🔗 링크공유</button>
+  </div>
+  <h1>구매 고객 안내<br>자주 묻는 질문</h1>
+  <p>구매부터 배송·설치·사후관리까지<br>궁금한 내용을 편하게 확인해보세요.</p>
+</header>
+<main>
+  <div class="intro">
+    <b>삼성스토어 신세계센텀시티</b>
+    <p>신세계백화점 센텀시티 7층 삼성스토어<br>아래 질문을 선택하면 상세 안내를 확인할 수 있습니다.</p>
+  </div>
+  <div class="search-wrap">
+    <input id="search" class="search" type="search" placeholder="궁금한 내용을 검색해보세요 (예: 캐시백, 식기세척기, 구독)">
+    <button type="button" id="clearSearch" class="clear-btn" aria-label="검색어 지우기">✕</button>
+  </div>
+  <div class="filters" id="filters">
+    <button type="button" class="active" data-filter="all">전체 (8)</button>
+    <button type="button" data-filter="배송">배송 (1)</button>
+    <button type="button" data-filter="혜택">결제·혜택 (2)</button>
+    <button type="button" data-filter="설치">설치 (2)</button>
+    <button type="button" data-filter="AS">AS (1)</button>
+    <button type="button" data-filter="구독">구독 (2)</button>
+  </div>
+  <div class="toolbar">
+    <span class="count" id="resultCount">총 8개의 안내</span>
+    <button type="button" class="toggle-all" id="toggleAllBtn">모두 펼치기</button>
+  </div>
+
+  <section class="faq" data-category="배송">
+    <button type="button" class="question"><span class="num">01</span><span class="qtext">배송 일자, 시간을 정할 수 있나요?</span><span class="arrow">⌄</span></button>
+    <div class="answer">
+      배송 희망일을 알려주시면 <strong>최대한 희망하시는 날짜에 맞춰 배송</strong>해드립니다.<br><br>
+      다만 제품 재고 상황에 따라 일부 제품의 배송이 지연될 수 있습니다.<br><br>
+      배송 시간은 보통 <strong>배송 전날 저녁 7시 전후 기사님께서 연락</strong>드릴 예정이며, 기사님과 배송 시간을 조율하시면 됩니다.<br><br>
+      희망하시는 시간대가 있다면 미리 말씀해주세요. 배송 요청사항으로 전달해두도록 하겠습니다.
+    </div>
+  </section>
+
+  <section class="faq" data-category="혜택">
+    <button type="button" class="question"><span class="num">02</span><span class="qtext">캐시백, 상품권은 언제 어떻게 받을 수 있나요?</span><span class="arrow">⌄</span></button>
+    <div class="answer">
+      <div class="subhead">💳 캐시백</div>
+      캐시백은 <strong>제품 설치 후 2개월 뒤 5일에 삼성충전카드로 지급</strong>됩니다.<br><br>
+      삼성충전카드로 지급된 금액은 본인 계좌로 출금할 수 있으며, <strong>최대 500만원까지 출금 가능</strong>합니다. 초과되는 금액은 다음 달로 이월됩니다.
+      <div class="subhead">삼성충전카드 출금 방법</div>
+      <strong>① 전화로 신청</strong><br>
+      <span class="tel-box">1688-3091 <button type="button" class="copy-tel" data-tel="1688-3091">복사</button></span> → 상담원 연결 → 출금 요청<br><br>
+      <strong>② 모니모 앱에서 신청</strong><br>모니모 앱 → 우측 상단 pay → 카드 변경 → 삼성충전카드 → 잔액 바로가기 → 환불 신청
+      <div class="subhead">🎁 상품권</div>
+      상품권은 <strong>제품 설치 후 약 2~4주 이내 모바일로 발송</strong>됩니다.<br><br>
+      모바일 상품권 수령 후에는 <strong>유효기간 내 반드시 교환 및 사용</strong>해주세요.
+    </div>
+  </section>
+
+  <section class="faq" data-category="설치">
+    <button type="button" class="question"><span class="num">03</span><span class="qtext">제품 설치 시 추가 비용이 발생하나요?</span><span class="arrow">⌄</span></button>
+    <div class="answer">
+      제품 및 설치 환경에 따라 <strong>기본 설치 범위 외 추가 비용이 발생할 수 있습니다.</strong>
+      <div class="subhead">제품별 추가 비용이 발생할 수 있는 작업</div>
+      <div class="cost-list">
+        <div class="cost"><b>식기세척기</b><span>싱크대 상판 가공, 수납장 철거·리폼, 급수·배수 연결 등</span></div>
+        <div class="cost"><b>로봇청소기</b><span>직·배수 연결, 급수·배수관 연장 및 설치 환경에 따른 추가 작업 등</span></div>
+        <div class="cost"><b>인덕션</b><span>전기공사, 전용 배선·차단기 관련 작업, 상판 타공 및 가공 등</span></div>
+        <div class="cost"><b>정수기</b><span>급수관 연장, 배수 연결, 상판 타공 등 설치 환경에 따른 작업</span></div>
+        <div class="cost"><b>일반 에어컨</b><span>배관 연장, 배수펌프, 앵글, 타공 및 추가 배관 작업 등</span></div>
+        <div class="cost"><b>시스템에어컨</b><span>배관·배수 관련 추가 작업, 천장 내부 작업 및 설치 환경에 따른 부대 작업 등</span></div>
+      </div>
+      <div class="subhead">기타 특수 작업 및 장비 사용료</div>
+      사다리차, 스카이, 곤돌라, 크레인 등 특수 장비가 필요한 경우 별도 비용이 발생할 수 있습니다. 엘리베이터 이용 제한, 제품 반입 동선, 설치 장소의 구조 등에 따라서도 추가 작업이 필요할 수 있습니다.
+      <a class="link" href="https://www.samsung.com/sec/buying-guide/" target="_blank" rel="noopener noreferrer">삼성닷컴 제품별 설치 가이드 확인하기 ↗</a>
+      <div class="notice">※ 위 항목은 추가 비용이 발생할 수 있는 작업의 예시입니다. 실제 발생 여부와 비용은 제품 모델, 설치 환경, 작업 범위 및 현장 확인 결과에 따라 달라집니다. 정확한 비용은 설치 전 공식 안내 및 현장 확인을 통해 확인해주세요.</div>
+    </div>
+  </section>
+
+  <section class="faq" data-category="혜택">
+    <button type="button" class="question"><span class="num">04</span><span class="qtext">백화점 실적 적립이 궁금해요</span><span class="arrow">⌄</span></button>
+    <div class="answer">
+      결제 수단에 따라 백화점 실적 적립 비율이 달라집니다.<br><br>
+      <strong>제휴카드 · 현금 결제</strong><br>→ 결제금액의 <strong>100% 적립</strong><br><br>
+      <strong>일반카드 · 상품권 결제</strong><br>→ 결제금액의 <strong>50% 적립</strong>
+      <div class="notice">※ 백화점 실적 적립 기준은 결제 조건 및 백화점 운영 정책에 따라 달라질 수 있으므로 결제 시 최종 확인해주세요.</div>
+    </div>
+  </section>
+
+  <section class="faq" data-category="AS">
+    <button type="button" class="question"><span class="num">05</span><span class="qtext">AS 기준이 궁금해요</span><span class="arrow">⌄</span></button>
+    <div class="answer">
+      제품별 품질보증기간 및 AS 기준은 삼성전자서비스 홈페이지에서 확인하실 수 있습니다.
+      <a class="link" href="https://www.samsungsvc.co.kr/info/fee?tab=assure" target="_blank" rel="noopener noreferrer">AS · 품질보증 기준 확인하기 ↗</a>
+      <div class="subhead">💍 혼수 가전 무상보증 연장 혜택</div>
+      혼수 가전 구매 시 <strong>5대 가전 무상보증 연장 혜택</strong>을 확인하실 수 있습니다.
+      <a class="link" href="https://www.samsung.com/sec/membership/membershipMileage/" target="_blank" rel="noopener noreferrer">혼수 가전 무상보증 연장 혜택 확인 ↗</a>
+    </div>
+  </section>
+
+  <section class="faq" data-category="구독">
+    <button type="button" class="question"><span class="num">06</span><span class="qtext">구독 카드 변경 방법이 궁금해요</span><span class="arrow">⌄</span></button>
+    <div class="answer">
+      <strong>새로 발급한 실물카드를 수령한 후</strong> 구독 결제카드를 변경할 수 있습니다.
+      <div class="subhead">① 전화로 변경하기</div>
+      <span class="tel-box">1588-6084 <button type="button" class="copy-tel" data-tel="1588-6084">복사</button></span> → 상담원 연결 → <strong>카드 변경 요청</strong>
+      <div class="subhead">② 삼성닷컴에서 직접 변경하기</div>
+      삼성닷컴 → 로그인 → 마이페이지 → 상단 메뉴를 오른쪽으로 넘겨 <strong>AI 구독클럽</strong> → 나의 AI 구독클럽 → 상세조회 → <strong>결제카드 변경</strong>
+      <a class="link" href="https://www.samsung.com/sec/" target="_blank" rel="noopener noreferrer">삼성닷컴 바로가기 ↗</a>
+    </div>
+  </section>
+
+  <section class="faq" data-category="구독">
+    <button type="button" class="question"><span class="num">07</span><span class="qtext">구독 카드 실적, 혜택이 궁금해요</span><span class="arrow">⌄</span></button>
+    <div class="answer">
+      구독 제휴카드는 <strong>카드사 및 전월 이용실적에 따라 혜택이 달라질 수 있습니다.</strong><br><br>
+      최신 카드별 실적 조건과 혜택은 삼성닷컴 AI 구독클럽에서 확인해주세요.
+      <a class="link" href="https://www.samsung.com/sec/ai-subs/guide/" target="_blank" rel="noopener noreferrer">구독 제휴카드 혜택 확인하기 ↗</a>
+      <div class="subhead">삼성닷컴 접속 후 확인 방법</div>
+      <strong>「구독 제휴 카드」</strong> 메뉴를 선택해주세요.
+    </div>
+  </section>
+
+  <section class="faq" data-category="설치">
+    <button type="button" class="question"><span class="num">08</span><span class="qtext">설치가이드 / 리폼 추가 설치비</span><span class="arrow">⌄</span></button>
+    <div class="answer">
+      <div class="subhead">로봇청소기</div>
+      <a class="link" href="https://www.samsung.com/sec/vacuum-cleaners/bespoke_ai_steam_interior_fit/" target="_blank" rel="noopener noreferrer">로봇청소기 설치 안내 보기 ↗</a>
+      <div class="subhead">인덕션/정수기/냉장고/후드 등 주방가전</div>
+      <a class="link" href="https://www.samsung.com/sec/buying-guide/" target="_blank" rel="noopener noreferrer">주방 가전 설치 가이드 보기 ↗</a>
+      <div class="subhead">식기세척기</div>
+      <a class="link" href="https://www.samsung.com/sec/dishwashers/dishwashers-install-guide/" target="_blank" rel="noopener noreferrer">식기세척기 설치 가이드 보기 ↗</a>
+      <div class="subhead">시스템 에어컨 추가설치비</div>
+      <a class="link" href="https://www.samsung.com/sec/faq/75/2986/" target="_blank" rel="noopener noreferrer">시스템 에어컨 추가설치비 안내 보기 ↗</a>
+      <div class="subhead">에어컨 추가설치비</div>
+      <a class="link" href="https://www.samsung.com/sec/samsung-care-plus/move-out-ac/AC-TCMACMUU/" target="_blank" rel="noopener noreferrer">에어컨 추가설치비 단가표 원문 보기 ↗</a>
+    </div>
+  </section>
+
+  <div id="empty" class="notice hidden">검색 결과가 없습니다. 다른 검색어로 찾아주세요.</div>
+</main>
+<footer class="footer">SAMSUNG STORE · 신세계센텀시티<br>신세계백화점 센텀시티 7층 삼성스토어<br>본 안내는 고객 편의를 위한 참고 자료이며, 최종 기준은 공식 안내 및 현장 확인을 따릅니다.</footer>
+</div>
+
+<button type="button" class="top-btn" id="topBtn" aria-label="맨 위로">↑</button>
+<div class="toast" id="toast"></div>
+
+<script>
+const toast = document.getElementById('toast');
+let toastTimer;
+function showToast(msg) {
+  toast.textContent = msg;
+  toast.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => toast.classList.remove('show'), 2200);
+}
+
+// FAQ 아코디언
+document.querySelectorAll('.question').forEach(btn => btn.addEventListener('click', () => {
+  const item = btn.closest('.faq');
+  item.classList.toggle('open');
+  updateToggleAllText();
+}));
+
+// 모두 펼치기 / 접기
+const toggleAllBtn = document.getElementById('toggleAllBtn');
+function updateToggleAllText() {
+  const visibleFaqs = [...document.querySelectorAll('.faq:not(.hidden)')];
+  const allOpen = visibleFaqs.length > 0 && visibleFaqs.every(f => f.classList.contains('open'));
+  toggleAllBtn.textContent = allOpen ? '모두 접기' : '모두 펼치기';
+}
+toggleAllBtn.addEventListener('click', () => {
+  const visibleFaqs = [...document.querySelectorAll('.faq:not(.hidden)')];
+  const shouldOpen = !visibleFaqs.every(f => f.classList.contains('open'));
+  visibleFaqs.forEach(f => f.classList.toggle('open', shouldOpen));
+  updateToggleAllText();
+});
+
+// 검색 및 필터
+let active = 'all';
+const search = document.getElementById('search');
+const clearSearch = document.getElementById('clearSearch');
+const resultCount = document.getElementById('resultCount');
+
+const originalTexts = new Map();
+document.querySelectorAll('.faq').forEach(item => {
+  originalTexts.set(item, {
+    q: item.querySelector('.qtext').innerHTML,
+    a: item.querySelector('.answer').innerHTML
+  });
+});
+
+function highlightText(html, keyword) {
+  if (!keyword) return html;
+  const escaped = keyword.replace(/[.*+?^${}()|[\]\]/g, '\$&');
+  const regex = new RegExp(`(${escaped})(?![^<]*>)`, 'gi');
+  return html.replace(regex, '<mark>$1</mark>');
+}
+
+function filterFaq() {
+  const rawQ = search.value.trim();
+  const q = rawQ.toLowerCase();
+  clearSearch.classList.toggle('visible', rawQ.length > 0);
+  let shown = 0;
+
+  document.querySelectorAll('.faq').forEach(item => {
+    const orig = originalTexts.get(item);
+    const qEl = item.querySelector('.qtext');
+    const aEl = item.querySelector('.answer');
+    qEl.innerHTML = orig.q;
+    aEl.innerHTML = orig.a;
+
+    const category = item.dataset.category;
+    const matchCategory = active === 'all' || category === active;
+    const matchText = item.innerText.toLowerCase().includes(q);
+    const show = matchCategory && matchText;
+
+    item.classList.toggle('hidden', !show);
+    if (show) {
+      shown++;
+      if (rawQ) {
+        qEl.innerHTML = highlightText(orig.q, rawQ);
+        aEl.innerHTML = highlightText(orig.a, rawQ);
+        item.classList.add('open');
+      }
+    }
+  });
+
+  bindCopyTelButtons();
+  resultCount.textContent = `총 ${shown}개의 안내`;
+  document.getElementById('empty').classList.toggle('hidden', shown !== 0);
+  updateToggleAllText();
+}
+
+document.querySelectorAll('.filters button').forEach(btn => btn.addEventListener('click', () => {
+  document.querySelectorAll('.filters button').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  active = btn.dataset.filter;
+  filterFaq();
+}));
+
+search.addEventListener('input', filterFaq);
+clearSearch.addEventListener('click', () => {
+  search.value = '';
+  filterFaq();
+  search.focus();
+});
+
+// 전화번호 복사
+function bindCopyTelButtons() {
+  document.querySelectorAll('.copy-tel').forEach(btn => {
+    btn.onclick = (e) => {
+      e.stopPropagation();
+      const tel = btn.dataset.tel;
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText(tel).then(() => showToast(`${tel} 번호가 복사되었습니다.`));
+      } else {
+        showToast(`전화번호: ${tel}`);
+      }
+    };
+  });
+}
+bindCopyTelButtons();
+
+// 링크 공유
+document.getElementById('shareBtn').addEventListener('click', async () => {
+  const shareData = {
+    title: '삼성스토어 신세계센텀시티 | 구매 고객 안내 FAQ',
+    text: '구매부터 배송·설치·사후관리까지 자주 묻는 질문을 확인해보세요.',
+    url: window.location.href
+  };
+  if (navigator.share) {
+    try { await navigator.share(shareData); } catch (e) {}
+  } else if (navigator.clipboard) {
+    await navigator.clipboard.writeText(window.location.href);
+    showToast('페이지 링크가 복사되었습니다.');
+  }
+});
+
+// 맨 위로 버튼
+const topBtn = document.getElementById('topBtn');
+window.addEventListener('scroll', () => {
+  topBtn.classList.toggle('show', window.scrollY > 240);
+});
+topBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+</script>
+</body>
+</html>
